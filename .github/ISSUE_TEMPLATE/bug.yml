@@ -1,0 +1,24 @@
+name: Bug report
+description: Report a reproducible problem without personal data
+body:
+  - type: markdown
+    attributes:
+      value: Never attach personal photos, real paths, embeddings, databases or private logs. Report security issues privately.
+  - type: input
+    id: version
+    attributes:
+      label: FrameFind version, operating system and CPU or CUDA
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps using public test fixtures
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What happened and what you expected
+    validations:
+      required: true

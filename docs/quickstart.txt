@@ -1,0 +1,25 @@
+FrameFind v0.1.0  |  Windows x64
+Find yourself in thousands of photos.
+
+Extract the entire ZIP to a local folder. Keep FrameFind.exe beside _internal.
+Double-click FrameFind.exe. No account, internet connection or GPU is required.
+
+1. Drop a photo on the window. If asked, pick the face to find. You can add
+   more photos of the same person.
+2. Choose a photo folder and select Start Search. Scan only libraries you
+   have permission to process. The local index can be disabled or deleted in
+   Settings. Choose Session only before scanning to avoid storing embeddings.
+3. Check Matches and Review. Scores are cosine similarities, not identity
+   probabilities. Click photos to select them. Double-click for a preview.
+   Selections carry across filters. Clear removes all selections.
+4. Export copies preserves every face and all metadata. Privacy Export saves
+   new PNGs. Pick the face to keep, then check all other people in After.
+   On Before, drag a box over any missed face. Switch to Solid colour for
+   maximum coverage. Review uncertain targets before exporting.
+
+Inspect every output before sharing. Detection can miss people. Blur and
+pixelation may preserve identifying details. Other visual clues can identify
+people even when all faces are masked.
+
+This build supports JPG, JPEG, PNG, WebP, TIFF and BMP. It uses CPU inference.
+Third-party notices and licences are in _internal.

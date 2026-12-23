@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "framefind"
+version = "0.1.0"
+description = "Private, offline face search and selective photo masking"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "Apache-2.0"
+authors = [{name = "GunnerJyo"}]
+dependencies = [
+ "numpy==2.5.5",
+ "opencv-python-headless==4.14.0.94",
+ "Pillow==13.0.0",
+ "PySide6-Essentials==6.12.1",
+]
+
+[project.urls]
+Homepage = "https://github.com/GunnerJyo/FrameFind"
+Source = "https://github.com/GunnerJyo/FrameFind"
+Issues = "https://github.com/GunnerJyo/FrameFind/issues"
+Releases = "https://github.com/GunnerJyo/FrameFind/releases"
+Changelog = "https://github.com/GunnerJyo/FrameFind/blob/main/CHANGELOG.md"
+
+[project.optional-dependencies]
+heif = ["pillow-heif==1.9.0"]
+dev = ["pytest==9.2.0", "ruff==0.17.8", "pyinstaller==6.22.3"]
+
+[project.gui-scripts]
+framefind = "framefind.main:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E4","E7","E9","F","I","B","UP","RUF100"]
+ignore = ["E501"]
